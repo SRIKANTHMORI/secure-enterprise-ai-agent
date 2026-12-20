@@ -1,0 +1,28 @@
+
+Enterprise API Security
+
+1. OAuth 2.0:
+OAuth 2.0 is an authorization framework
+used to provide delegated access to APIs.
+
+2. JWT:
+JSON Web Tokens are used to securely
+represent claims between parties.
+
+3. API Gateway:
+An API Gateway manages API traffic,
+authentication, authorization and rate limiting.
+
+4. Prompt Injection:
+Prompt injection is an attack that attempts
+to manipulate AI instructions using malicious input.
+
+5. RAG:
+Retrieval Augmented Generation retrieves
+relevant information from external documents
+to provide context to an AI model.
+
+6. Managed Identity:
+Managed Identity allows Azure resources
+to authenticate to supported services
+without storing credentials in application code.
